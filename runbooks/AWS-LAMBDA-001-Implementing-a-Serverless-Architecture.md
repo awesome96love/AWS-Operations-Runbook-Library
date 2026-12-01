@@ -1,5 +1,5 @@
 # AWS-LAMBDA-001 — Implementing a Serverless Architecture on AWS
-
+# 
 Guided lab | NETC 3300 / ITNW 2475 | Estimated duration: 40 minutes
 
 ## Session values
