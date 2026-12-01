@@ -61,6 +61,7 @@ Lab score:
 > The original guide does not contain a numbered Step 13.
 
 - [ ] 14. Download lab-application.yaml from the original guide.
+  - [ ] NETC 3300 — Take required screenshot for Step 14.
 - [ ] 15. Create the application stack:
   - [ ] Choose Create stack → With new resources (standard).
   - [ ] Select Choose an exsisting template → Upload a template file; choose lab-application.yaml.
@@ -148,6 +149,7 @@ Lab score:
   - [ ] Verify its start time matches this lab session.
   - [ ] Wait for Completed status.
   - [ ] Copy the snapshot ID to Notepad.
+  - [ ] NETC 3300 — Take screenshot of the Web Data EBS snapshot showing Completed status.
 
 **Success check:** Application stack deleted; network stack retained; recent **Web Data** EBS snapshot reaches **Completed**.
 
